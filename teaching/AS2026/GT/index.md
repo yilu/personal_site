@@ -28,20 +28,20 @@ title: Group Theory and its Applications
 ### 课程讲义：
 <span style="color: gray">讲义按章节编排，随课程进度更新；各章内容与讲课顺序不完全一一对应，实际进度见下方“课程进度”。后续章节列出本学期拟讲内容，讲义将随课程进度发布。各章后标注日期：“更新”为首次发布，“修订”为发布后的改动，可据此判断手中的副本是否需要重新下载。</span>
 
-  - [封面、目录与参考书]({{ site.url }}/teaching/AS2026/GT/notes/GT-front.pdf) <span style="color: gray">（2026-10-05 修订）</span>
+  - [封面、目录与参考书]({{ site.url }}/teaching/AS2026/GT/notes/GT-front.pdf) <span style="color: gray">（2026-11-26 修订）</span>
 
   **第一部分　群 (Groups)**
-  1. [Introduction]({{ site.url }}/teaching/AS2026/GT/notes/GT-ch01.pdf) <span style="color: gray">（2026-09-22 修订）</span>
-  2. [Groups: basic definitions and examples]({{ site.url }}/teaching/AS2026/GT/notes/GT-ch02.pdf) <span style="color: gray">（2026-09-22 修订）</span>
-  3. [Homomorphism and isomorphism]({{ site.url }}/teaching/AS2026/GT/notes/GT-ch03.pdf) <span style="color: gray">（2026-09-22 修订）</span>
-  4. [Group actions]({{ site.url }}/teaching/AS2026/GT/notes/GT-ch04.pdf) <span style="color: gray">（2026-09-22 更新）</span>
-  5. [The symmetric group]({{ site.url }}/teaching/AS2026/GT/notes/GT-ch05.pdf) <span style="color: gray">（2026-10-04 更新）</span>
-  6. [Normal subgroups, quotients, and extensions]({{ site.url }}/teaching/AS2026/GT/notes/GT-ch06.pdf) <span style="color: gray">（2026-10-16 修订）</span>
+  1. [Introduction]({{ site.url }}/teaching/AS2026/GT/notes/GT-ch01.pdf) <span style="color: gray">（2026-11-26 修订）</span>
+  2. [Groups: basic definitions and examples]({{ site.url }}/teaching/AS2026/GT/notes/GT-ch02.pdf) <span style="color: gray">（2026-11-26 修订）</span>
+  3. [Homomorphism and isomorphism]({{ site.url }}/teaching/AS2026/GT/notes/GT-ch03.pdf) <span style="color: gray">（2026-11-26 修订）</span>
+  4. [Group actions]({{ site.url }}/teaching/AS2026/GT/notes/GT-ch04.pdf) <span style="color: gray">（2026-11-26 修订）</span>
+  5. [The symmetric group]({{ site.url }}/teaching/AS2026/GT/notes/GT-ch05.pdf) <span style="color: gray">（2026-11-26 修订）</span>
+  6. [Normal subgroups, quotients, and extensions]({{ site.url }}/teaching/AS2026/GT/notes/GT-ch06.pdf) <span style="color: gray">（2026-11-26 修订）</span>
 
   **第二部分　群表示论 (Representation theory)**
-  7. [Representations]({{ site.url }}/teaching/AS2026/GT/notes/GT-ch07.pdf) <span style="color: gray">（2026-11-05 修订）</span>
-  8. [Unitarity and reducibility]({{ site.url }}/teaching/AS2026/GT/notes/GT-ch08.pdf) <span style="color: gray">（2026-11-05 更新）</span>
-  9. Schur's lemmas, orthogonality, and characters
+  7. [Representations]({{ site.url }}/teaching/AS2026/GT/notes/GT-ch07.pdf) <span style="color: gray">（2026-11-26 修订）</span>
+  8. [Unitarity and reducibility]({{ site.url }}/teaching/AS2026/GT/notes/GT-ch08.pdf) <span style="color: gray">（2026-11-26 修订）</span>
+  9. [Schur's lemmas, orthogonality, and characters]({{ site.url }}/teaching/AS2026/GT/notes/GT-ch09.pdf) <span style="color: gray">（2026-11-26 更新）</span>
   10. Rotations and tensor symmetries
 {:start="7"}
 
@@ -81,7 +81,7 @@ title: Group Theory and its Applications
 | 11 月 13 日（周五） | §8.1（Haar 测度的定义与例子，讲至 GL(n, ℝ)） |
 | 11 月 18 日（周三） | §8.1（完成 Haar 测度部分）；§8.2（正则表示，讲至矩阵元张成的不变子空间） |
 | 11 月 20 日（周五） | <span style="color: gray">停课（校运动会）</span> |
-| 11 月 25 日（周三） |  |
+| 11 月 25 日（周三） | 完成第八章 |
 | 11 月 27 日（周五） |  |
 | 12 月 2 日（周三） |  |
 | 12 月 4 日（周五） |  |

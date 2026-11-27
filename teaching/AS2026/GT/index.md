@@ -102,6 +102,7 @@ title: Group Theory and its Applications
   5. [HW05]({{ site.url }}/teaching/AS2026/GT/hw/hw05.pdf) (Due on 2026-11-15)
   6. [HW06]({{ site.url }}/teaching/AS2026/GT/hw/hw06.pdf) (Due on 2026-11-22)
   7. [HW07]({{ site.url }}/teaching/AS2026/GT/hw/hw07.pdf) (Due on 2026-12-06)
+  8. [HW08]({{ site.url }}/teaching/AS2026/GT/hw/hw08.pdf) (Due on 2026-12-13)
 
 <br />
 

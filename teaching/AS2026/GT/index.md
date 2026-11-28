@@ -28,7 +28,7 @@ title: Group Theory and its Applications
 ### 课程讲义：
 <span style="color: gray">讲义按章节编排，随课程进度更新；各章内容与讲课顺序不完全一一对应，实际进度见下方“课程进度”。后续章节列出本学期拟讲内容，讲义将随课程进度发布。各章后标注日期：“更新”为首次发布，“修订”为发布后的改动，可据此判断手中的副本是否需要重新下载。</span>
 
-  - [封面、目录与参考书]({{ site.url }}/teaching/AS2026/GT/notes/GT-front.pdf) <span style="color: gray">（2026-11-26 修订）</span>
+  - [封面、目录与参考书]({{ site.url }}/teaching/AS2026/GT/notes/GT-front.pdf) <span style="color: gray">（2026-11-28 修订）</span>
 
   **第一部分　群 (Groups)**
   1. [Introduction]({{ site.url }}/teaching/AS2026/GT/notes/GT-ch01.pdf) <span style="color: gray">（2026-11-26 修订）</span>
@@ -41,12 +41,12 @@ title: Group Theory and its Applications
   **第二部分　群表示论 (Representation theory)**
   7. [Representations]({{ site.url }}/teaching/AS2026/GT/notes/GT-ch07.pdf) <span style="color: gray">（2026-11-26 修订）</span>
   8. [Unitarity and reducibility]({{ site.url }}/teaching/AS2026/GT/notes/GT-ch08.pdf) <span style="color: gray">（2026-11-26 修订）</span>
-  9. [Schur's lemmas, orthogonality, and characters]({{ site.url }}/teaching/AS2026/GT/notes/GT-ch09.pdf) <span style="color: gray">（2026-11-26 更新）</span>
-  10. Rotations and tensor symmetries
+  9. [Schur's lemmas, orthogonality, and characters]({{ site.url }}/teaching/AS2026/GT/notes/GT-ch09.pdf) <span style="color: gray">（2026-11-28 修订）</span>
+  10. [Tensor symmetries and rotations]({{ site.url }}/teaching/AS2026/GT/notes/GT-ch10.pdf) <span style="color: gray">（2026-11-28 更新）</span>
 {:start="7"}
 
-  **第三部分　应用 (Applications)** <span style="color: gray">（讲义待发布）</span>
-  11. Point groups and local excitations
+  **第三部分　应用 (Applications)**
+  11. [Point groups and local excitations]({{ site.url }}/teaching/AS2026/GT/notes/GT-ch11.pdf) <span style="color: gray">（2026-11-28 更新）</span>
   12. Translation symmetry and Bloch states
   13. Crystal and magnetic symmetries of bands
   14. Order parameters, density waves, and superconductivity

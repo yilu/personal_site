@@ -82,9 +82,9 @@ title: Group Theory and its Applications
 | 11 月 18 日（周三） | §8.1（完成 Haar 测度部分）；§8.2（正则表示，讲至矩阵元张成的不变子空间） |
 | 11 月 20 日（周五） | <span style="color: gray">停课（校运动会）</span> |
 | 11 月 25 日（周三） | 完成第八章 |
-| 11 月 27 日（周五） |  |
-| 12 月 2 日（周三） |  |
-| 12 月 4 日（周五） |  |
+| 11 月 27 日（周五） | §9.1–§9.2 |
+| 12 月 2 日（周三） | §9.2–§9.3 |
+| 12 月 4 日（周五） | §9.3–§9.5 |
 | 12 月 9 日（周三） |  |
 | 12 月 11 日（周五） |  |
 | 12 月 16 日（周三） |  |
@@ -103,6 +103,7 @@ title: Group Theory and its Applications
   6. [HW06]({{ site.url }}/teaching/AS2026/GT/hw/hw06.pdf) (Due on 2026-11-22)
   7. [HW07]({{ site.url }}/teaching/AS2026/GT/hw/hw07.pdf) (Due on 2026-12-06)
   8. [HW08]({{ site.url }}/teaching/AS2026/GT/hw/hw08.pdf) (Due on 2026-12-13)
+  9. [HW09]({{ site.url }}/teaching/AS2026/GT/hw/hw09.pdf) (Due on 2026-12-20)
 
 <br />
 

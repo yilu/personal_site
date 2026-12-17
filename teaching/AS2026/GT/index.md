@@ -87,7 +87,7 @@ title: Group Theory and its Applications
 | 12 月 4 日（周五） | §9.3–§9.5 |
 | 12 月 9 日（周三） | §9.5；§10.3（SU(2) 与 SO(3) 的不可约表示） |
 | 12 月 11 日（周五） | 邵陆兵主讲 |
-| 12 月 16 日（周三） |  |
+| 12 月 16 日（周三） | §11.1–§11.2（讲至 C<sub>2v</sub> 分子振动模式及其与红外、拉曼散射的耦合） |
 | 12 月 18 日（周五） |  |
 | 12 月 23 日（周三） |  |
 | 12 月 25 日（周五） |  |
@@ -104,6 +104,7 @@ title: Group Theory and its Applications
   7. [HW07]({{ site.url }}/teaching/AS2026/GT/hw/hw07.pdf) (Due on 2026-12-06)
   8. [HW08]({{ site.url }}/teaching/AS2026/GT/hw/hw08.pdf) (Due on 2026-12-13)
   9. [HW09]({{ site.url }}/teaching/AS2026/GT/hw/hw09.pdf) (Due on 2026-12-20)
+  10. [HW10]({{ site.url }}/teaching/AS2026/GT/hw/hw10.pdf) (Due on 2026-12-27)
 
 <br />
 

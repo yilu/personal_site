@@ -7,6 +7,8 @@ title: Group Theory and its Applications
 
 ## <span style="color: red">Group Theory and its Applications, Autumn 2026 / 群论及其应用</span>
 
+### <span style="color: red">考试时间：2026-12-31 14:00-16:00（星期四），考场：教102</span>
+
 ### 课程信息：
   - [课程安排（第一次课幻灯片）]({{ site.url }}/teaching/AS2026/GT/notes/GT-lecture00.pdf) <span style="color: gray">（2026-09-15 更新）</span>
 
@@ -89,8 +91,8 @@ title: Group Theory and its Applications
 | 12 月 11 日（周五） | 邵陆兵主讲 |
 | 12 月 16 日（周三） | §11.1–§11.2（讲至 C<sub>2v</sub> 分子振动模式及其与红外、拉曼散射的耦合） |
 | 12 月 18 日（周五） | §11.2–§11.4 |
-| 12 月 23 日（周三） |  |
-| 12 月 25 日（周五） |  |
+| 12 月 23 日（周三） | §11.4；§12.1–§12.4（Bloch 态与能带相容性） |
+| 12 月 25 日（周五） | 全学期复习 |
 
 ### 习题 (共十次)：
 <span style="color: gray">随课程进度更新，一般每周发布，约两周后周日交，具体日期见各次习题。</span>
